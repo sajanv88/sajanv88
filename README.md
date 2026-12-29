@@ -32,6 +32,6 @@ for B2B businesses.
 
 ## Get in touch
 
-- LinkedIn: [linkedin.com/in/your-handle](https://linkedin.com/in/your-handle)
+- LinkedIn: [sajan](https://linkedin.com/in/sajankumarv)
 - X: [@sajanvtech](https://x.com/sajanvtech)
 - Web: [site](https://sajankumarv.com/)
